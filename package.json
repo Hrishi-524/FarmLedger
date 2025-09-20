@@ -1,0 +1,20 @@
+{
+  "name": "agri-chain-mvp",
+  "version": "1.0.0",
+  "description": "Blockchain-based Agricultural Supply Chain Transparency System",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {},
+  "keywords": ["blockchain", "agriculture", "supply-chain", "transparency"],
+  "author": "Your Name",
+  "license": "MIT"
+}
